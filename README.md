@@ -9,7 +9,7 @@ This project uses AWS S3 and System Params. <br /> <br />
 	author_nickname: japinol
 	author_gitHub: japinol7
 	author_twitter: @japinol
-	Python requires: 3.13 or greater.
+	Python requires: 3.15 or greater.
 
 See the readme.md file on the Services readme file for more details.
 <br /> <br />
